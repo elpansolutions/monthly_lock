@@ -1,0 +1,88 @@
+{
+ "actions": [],
+ "creation": "2026-12-18 12:30:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "enabled",
+  "popup_enabled",
+  "column_break_settings",
+  "popup_roles",
+  "section_break_periods",
+  "periods"
+ ],
+ "fields": [
+  {
+   "default": "1",
+   "description": "When enabled, documents involving a Customer or Supplier in any Locked month cannot be created, edited, submitted, cancelled, amended, or deleted.",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "label": "Enable Monthly Lock"
+  },
+  {
+   "default": "1",
+   "description": "Show a lock reminder popup at the start of a new month if the previous month is not locked yet.",
+   "fieldname": "popup_enabled",
+   "fieldtype": "Check",
+   "label": "Show Month-Start Lock Popup"
+  },
+  {
+   "fieldname": "column_break_settings",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Accounts Manager, Accounts User, System Manager",
+   "description": "Comma-separated roles that receive the month-start popup (leave blank to target all roles containing 'Accounts').",
+   "fieldname": "popup_roles",
+   "fieldtype": "Data",
+   "label": "Popup Roles"
+  },
+  {
+   "fieldname": "section_break_periods",
+   "fieldtype": "Section Break",
+   "label": "Monthly Lock Periods"
+  },
+  {
+   "fieldname": "periods",
+   "fieldtype": "Table",
+   "label": "Periods",
+   "options": "Monthly Lock Period"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-12-18 12:30:00.000000",
+ "modified_by": "Administrator",
+ "module": "Monthly Lock",
+ "name": "Monthly Lock Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "Accounts Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Accounts User"
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
